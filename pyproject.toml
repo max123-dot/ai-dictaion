@@ -1,0 +1,20 @@
+[project]
+name = "scribeflow"
+version = "0.1.0"
+description = "Fast, local, free Linux AI dictation app with hold-to-talk, waveform visualizer, speech cleanup, and auto-paste"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "faster-whisper>=1.0.0",
+    "sounddevice>=0.4.6",
+    "numpy>=1.24.0",
+    "PyQt6>=6.5.0",
+    "pynput>=1.7.6",
+    "pyperclip>=1.8.2",
+    "requests>=2.31.0",
+    "scipy>=1.10.0",
+    "evdev>=2.0.0"
+]
+
+[project.scripts]
+scribeflow = "scribeflow.app:main"
